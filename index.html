@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Роман водитель — Междугородние поездки из Верхнего и Нижнего Уфалея на Toyota Corolla</title>
-  <meta name="description" content="Личный водитель Роман. Комфортные междугородние поездки от двери до двери из Верхнего и Нижнего Уфалея в Екатеринбург, Челябинск, аэропорты Кольцово и Баландино на белой Toyota Corolla.">
+  <title>Роман мастер — Ремонт стиральных машин и электроплит в Нижнем и Верхнем Уфалее</title>
+  <meta name="description" content="Частный мастер Роман. Ремонт стиральных машин, электроплит и духовок на дому в Нижнем и Верхнем Уфалее без посредников, а также онлайн-диагностика по видео и фото.">
   <style>
     :root {
       --bg-main: #0b0f17;
@@ -87,18 +87,18 @@
 
     .page-switcher {
       display: inline-flex;
-      flex-wrap: wrap;
       background: var(--bg-card);
       border: 1px solid var(--border-color);
       border-radius: 12px;
       padding: 4px;
       gap: 4px;
+      flex-wrap: wrap;
     }
 
     .switch-btn {
-      padding: 8px 13px;
+      padding: 8px 14px;
       border-radius: 9px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--text-muted);
       transition: all 0.2s ease;
@@ -201,6 +201,12 @@
       box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
     }
 
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #0b0f17;
+      box-shadow: 0 6px 20px rgba(245, 185, 66, 0.25);
+    }
+
     .btn-call {
       background: var(--bg-card);
       border: 1px solid rgba(245, 185, 66, 0.45);
@@ -233,137 +239,9 @@
     .section-sub {
       color: var(--text-muted);
       margin-bottom: 24px;
-      max-width: 720px;
+      max-width: 700px;
     }
 
-    /* Car Gallery */
-    .photo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-
-    .photo-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-
-    .photo-card img {
-      width: 100%;
-      height: 230px;
-      object-fit: cover;
-      display: block;
-      background: #0e141e;
-    }
-
-    .photo-caption {
-      padding: 14px 16px;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .photo-caption strong {
-      color: var(--text-main);
-    }
-
-    /* Tariffs */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 24px;
-      transition: border-color 0.2s ease;
-    }
-
-    .card:hover {
-      border-color: rgba(56, 189, 248, 0.4);
-    }
-
-    .card.highlight {
-      border-color: rgba(245, 185, 66, 0.45);
-      background: linear-gradient(160deg, #161f2f 0%, #111824 100%);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-      gap: 10px;
-    }
-
-    .tariff-price {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--gold);
-    }
-
-    .card-chip {
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--blue);
-    }
-
-    .card-chip.emerald {
-      background: rgba(16, 185, 129, 0.14);
-      color: var(--emerald);
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
-      color: var(--text-main);
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 16px;
-    }
-
-    .check-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .check-list li {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      padding-left: 22px;
-      position: relative;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--emerald);
-      font-weight: 700;
-    }
-
-    .check-list strong {
-      color: var(--text-main);
-    }
-
-    /* Interactive Constructor */
     .constructor-card {
       background: linear-gradient(160deg, #151e2d 0%, #101622 100%);
       border: 1px solid rgba(245, 185, 66, 0.35);
@@ -423,112 +301,233 @@
       white-space: pre-line;
     }
 
-    /* Routes Grid */
-    .routes-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
+    .online-card {
+      background: linear-gradient(145deg, #152236 0%, #111827 100%);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
     }
 
-    .route-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 20px;
+    .online-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .online-steps {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      margin: 16px 0 22px;
     }
 
-    .route-title {
+    .online-steps li {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .online-steps li::before {
+      content: "🎥";
+      position: absolute;
+      left: 0;
+      font-size: 0.9rem;
+    }
+
+    .online-steps strong {
+      color: var(--text-main);
+    }
+
+    .donate-box {
+      background: rgba(11, 15, 23, 0.8);
+      border: 1px solid rgba(245, 185, 66, 0.4);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .donate-title {
       font-size: 1.12rem;
       font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 4px;
+      color: var(--gold);
+      margin-bottom: 8px;
     }
 
-    .route-meta {
-      font-size: 0.88rem;
-      color: var(--blue);
-      font-weight: 600;
-    }
-
-    .route-desc {
+    .donate-desc {
       font-size: 0.9rem;
       color: var(--text-muted);
+      margin-bottom: 16px;
     }
 
-    .route-benefit {
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.28);
+    .sbp-box {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-color);
       border-radius: 10px;
       padding: 10px 12px;
-      font-size: 0.88rem;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
       color: var(--text-main);
     }
 
-    .route-benefit strong {
+    .sbp-phone {
+      font-size: 1.08rem;
+      font-weight: 800;
       color: var(--emerald);
-      font-size: 1rem;
+      display: block;
+      margin-top: 2px;
     }
 
-    /* FAQ Accordion */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
     }
 
-    details.faq-item {
+    .card {
       background: var(--bg-card);
       border: 1px solid var(--border-color);
       border-radius: var(--radius);
-      padding: 18px 20px;
-      transition: border-color 0.2s ease;
+      padding: 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    details.faq-item[open] {
-      border-color: rgba(245, 185, 66, 0.4);
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
     }
 
-    details.faq-item summary {
-      font-weight: 700;
-      font-size: 1.02rem;
-      color: var(--text-main);
-      cursor: pointer;
-      list-style: none;
+    .card-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      margin-bottom: 12px;
     }
 
-    details.faq-item summary::-webkit-details-marker {
-      display: none;
+    .card-icon {
+      font-size: 1.8rem;
     }
 
-    details.faq-item summary::after {
-      content: "+";
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--gold);
-      line-height: 1;
+    .card-chip {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--blue);
     }
 
-    details.faq-item[open] summary::after {
-      content: "−";
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--text-main);
     }
 
-    details.faq-item p {
-      margin-top: 12px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border-color);
+    .card p {
       color: var(--text-muted);
-      font-size: 0.94rem;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
     }
 
-    /* Rules & Conditions */
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-list li {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--emerald);
+      font-weight: 700;
+    }
+
+    .check-list strong {
+      color: var(--text-main);
+    }
+
+    .price-table {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .price-row:last-child {
+      border-bottom: none;
+    }
+
+    .price-name {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .price-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .price-val {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--gold);
+      white-space: nowrap;
+      background: rgba(245, 185, 66, 0.1);
+      border: 1px solid rgba(245, 185, 66, 0.25);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .geo-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .geo-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .geo-tag {
+      background: var(--bg-card);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .geo-tag.remote {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
     .grid-4 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -558,7 +557,40 @@
       color: var(--text-muted);
     }
 
-    /* CTA Banner */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--gold);
+      background: rgba(245, 185, 66, 0.14);
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
     .cta-box {
       background: linear-gradient(135deg, #162032, #111827);
       border: 1px solid rgba(56, 189, 248, 0.35);
@@ -630,7 +662,18 @@
       opacity: 1;
     }
 
+    @media (max-width: 768px) {
+      .online-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 600px) {
+      .price-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
       .btn {
         width: 100%;
       }
@@ -642,12 +685,11 @@
   <header>
     <div class="container header-inner">
       <div class="brand">
-        <span class="brand-badge">🚘 Роман водитель</span>
+        <span class="brand-badge">🔧 Роман мастер</span>
       </div>
       <nav class="page-switcher" aria-label="Переключение разделов">
-        <a href="index.html" class="switch-btn">🔧 Бытовая техника</a>
+        <a href="index.html" class="switch-btn active">🔧 Бытовая техника</a>
         <a href="pc.html" class="switch-btn">💻 Компьютеры и ноутбуки</a>
-        <a href="voditel.html" class="switch-btn active">🚘 Личный водитель</a>
       </nav>
     </div>
   </header>
@@ -655,257 +697,283 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="pill">🚘 Белая Toyota Corolla (2012 г.) • Поездки «от двери до двери»</div>
-        <h1>Личный водитель из Верхнего и Нижнего Уфалея в Екатеринбург, Челябинск и по области</h1>
+        <div class="pill">🛠 Выезд на дом (Нижний и Верхний Уфалей) • Онлайн-диагностика по РФ</div>
+        <h1>Частный мастер по ремонту стиральных машин и электроплит на дому</h1>
         <p class="hero-desc">
-          Здравствуйте! Меня зовут Роман. Отвезу вас с комфортом прямо от подъезда до нужного адреса, аэропорта, вокзала или клиники. Ухоженный седан Toyota Corolla с кондиционером и аудио/видео экраном, спокойный аккуратный стиль вождения без спешки и резких манёвров.
+          Здравствуйте! Меня зовут Роман. Я лично приезжаю к вам, нахожу точную причину поломки и восстанавливаю технику за один визит. А если вы из другого города — провожу онлайн-диагностику по фото, видео или звонку и помогаю определить неисправность дистанционно.
         </p>
         <div class="hero-badges">
-          <span class="mini-badge">👥 До 4 пассажиров</span>
-          <span class="mini-badge">🌅 Утренние и дневные рейсы</span>
-          <span class="mini-badge">🚫 Строго без животных</span>
-          <span class="mini-badge">🎬 Аудио/видео экран в салоне</span>
+          <span class="mini-badge">🧰 Ходовые запчасти везу с собой</span>
+          <span class="mini-badge">🎥 Онлайн-диагностика для других городов</span>
+          <span class="mini-badge">🛡 Моя личная гарантия на работу</span>
         </div>
         <div class="btn-group">
-          <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Хочу забронировать поездку на Toyota Corolla.')">⚡ Забронировать в MAX</button>
-          <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%BA%D1%83." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
-          <a href="tel:+79823044420" class="btn btn-call">📞 Позвонить водителю</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="car">
-      <div class="container">
-        <div class="section-tag">Автомобиль</div>
-        <h2>Белая Toyota Corolla (2012 г.)</h2>
-        <p class="section-sub">Чистый непрокуренный салон, просторный задний ряд для пассажиров, вместительный багажник и мультимедийный экран для комфортной дороги.</p>
-
-        <div class="photo-grid">
-          <div class="photo-card">
-            <img src="car1.jpg" alt="Белая Toyota Corolla 2012 — внешний вид" onerror="this.style.display='none'">
-            <div class="photo-caption">
-              <strong>Внешний вид</strong>
-              <span>Белый седан, подача к подъезду</span>
-            </div>
-          </div>
-          <div class="photo-card">
-            <img src="car2.jpg" alt="Салон Toyota Corolla — аудио/видео экран" onerror="this.style.display='none'">
-            <div class="photo-caption">
-              <strong>Комфортный салон</strong>
-              <span>Кондиционер и аудио/видео экран</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="tariffs">
-      <div class="container">
-        <div class="section-tag">Фиксированные тарифы</div>
-        <h2>Прозрачная стоимость без скрытых доплат</h2>
-        <p class="section-sub">Цена фиксируется заранее за весь автомобиль (до 4 пассажиров) — не зависит от пробок и погодных условий.</p>
-
-        <div class="grid-2">
-          <div class="card">
-            <div class="card-top">
-              <span class="tariff-price">8 000 ₽</span>
-              <span class="card-chip">Трансфер в одну сторону</span>
-            </div>
-            <h3>Поездка в одну сторону</h3>
-            <p>Прямой рейс «от двери до двери» в Екатеринбург, Челябинск, аэропорты Кольцово, Баландино и города области.</p>
-            <ul class="check-list">
-              <li><strong>Вся машина ваша</strong> — до 4 человек без посторонних попутчиков.</li>
-              <li><strong>Выгодно компанией</strong> — всего 2 000 ₽ с человека при поездке вчетвером.</li>
-              <li><strong>Подача к точному времени</strong> — приеду заранее к вашему дому в Верхнем или Нижнем Уфалее.</li>
-              <li><strong>Помощь с багажом</strong> — аккуратно погружу чемоданы и сумки.</li>
-            </ul>
-          </div>
-
-          <div class="card highlight">
-            <div class="card-top">
-              <span class="tariff-price">10 000 ₽</span>
-              <span class="card-chip emerald">Самый выгодный вариант</span>
-            </div>
-            <h3>Поездка на весь день (туда и обратно)</h3>
-            <p>Идеально для поездки в клинику, на обследование, за покупками, по делам или на мероприятия с возвращением домой в этот же день.</p>
-            <ul class="check-list">
-              <li><strong>Сопровождение и ожидание</strong> — дождусь вас и отвезу обратно в Уфалей.</li>
-              <li><strong>Несколько адресов в городе</strong> — заедем в нужные точки по маршруту.</li>
-              <li><strong>Экономия 6 000 ₽</strong> — дешевле, чем заказывать две отдельные поездки.</li>
-              <li><strong>Всего 2 500 ₽ с человека</strong> — при поездке компанией из 4 пассажиров.</li>
-            </ul>
-          </div>
+          <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
+          <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужна консультация по ремонту техники.')">⚡ Написать в MAX</button>
+          <a href="tel:+79823044420" class="btn btn-call">📞 Позвонить мастеру</a>
         </div>
       </div>
     </section>
 
     <section id="constructor">
       <div class="container">
-        <div class="section-tag">Онлайн-расчёт и бронь</div>
-        <h2>Конструктор поездки</h2>
-        <p class="section-sub">Выберите маршрут, тариф, дату и количество пассажиров — готовая заявка сформируется автоматически для отправки в MAX или WhatsApp.</p>
+        <div class="section-tag">Быстрая заявка мастеру</div>
+        <h2>Конструктор заявки на ремонт или онлайн-диагностику</h2>
+        <p class="section-sub">Выберите формат обращения, технику и симптом — сообщение сформируется автоматически для быстрой отправки в MAX или WhatsApp.</p>
 
         <div class="constructor-card">
           <div class="form-grid">
             <div class="form-group">
-              <label for="routeSelect">1. Маршрут / направление</label>
-              <select id="routeSelect" class="form-control" onchange="updateTripPreview()">
-                <option value="Верхний / Нижний Уфалей — Екатеринбург">Уфалей — Екатеринбург</option>
-                <option value="Верхний / Нижний Уфалей — Аэропорт Кольцово">Уфалей — Аэропорт Кольцово</option>
-                <option value="Верхний / Нижний Уфалей — Челябинск">Уфалей — Челябинск</option>
-                <option value="Верхний / Нижний Уфалей — Аэропорт Баландино">Уфалей — Аэропорт Баландино</option>
-                <option value="Встреча из Екатеринбурга / Кольцово в Уфалей">Встреча из Екатеринбурга / Кольцово</option>
-                <option value="Встреча из Челябинска / Баландино в Уфалей">Встреча из Челябинска / Баландино</option>
-                <option value="Другой маршрут по области">Другой маршрут по области</option>
+              <label for="formatType">1. Формат обращения</label>
+              <select id="formatType" class="form-control" onchange="updatePreview()">
+                <option value="Выезд на дом (Нижний / Верхний Уфалей)">Выезд на дом (Нижний / Верхний Уфалей)</option>
+                <option value="Онлайн-диагностика (другой город)">Онлайн-диагностика (другой город)</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="tariffSelect">2. Тариф</label>
-              <select id="tariffSelect" class="form-control" onchange="updateTripPreview()">
-                <option value="В одну сторону — 8 000 ₽">В одну сторону — 8 000 ₽</option>
-                <option value="На весь день (туда и обратно) — 10 000 ₽">На весь день (туда-обратно) — 10 000 ₽</option>
+              <label for="applianceType">2. Какая техника?</label>
+              <select id="applianceType" class="form-control" onchange="updateSymptoms()">
+                <option value="Стиральная машина">Стиральная машина</option>
+                <option value="Электроплита / духовой шкаф">Электроплита / духовой шкаф</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="tripDate">3. Дата и время выезда (утро / день)</label>
-              <input type="text" id="tripDate" class="form-control" placeholder="Например: 28 декабря в 08:00" oninput="updateTripPreview()">
+              <label for="symptomSelect">3. Что произошло (симптом)?</label>
+              <select id="symptomSelect" class="form-control" onchange="updatePreview()"></select>
             </div>
 
             <div class="form-group">
-              <label for="passengersSelect">4. Количество пассажиров</label>
-              <select id="passengersSelect" class="form-control" onchange="updateTripPreview()">
-                <option value="1 пассажир">1 пассажир</option>
-                <option value="2 пассажира">2 пассажира</option>
-                <option value="3 пассажира">3 пассажира</option>
-                <option value="4 пассажира">4 пассажира</option>
-              </select>
+              <label for="brandModel">4. Марка, модель или город (необязательно)</label>
+              <input type="text" id="brandModel" class="form-control" placeholder="Например: Indesit, Екатеринбург" oninput="updatePreview()">
             </div>
           </div>
 
           <div class="preview-box">
             <div class="preview-label">Текст вашей заявки (будет отправлен Роману):</div>
-            <div id="tripPreview" class="preview-text"></div>
+            <div id="messagePreview" class="preview-text"></div>
           </div>
 
           <div class="btn-group">
-            <button type="button" class="btn btn-max" onclick="submitTripToMax()">⚡ Отправить в MAX (копировать текст)</button>
-            <a id="waTripLink" href="https://wa.me/79823044420" target="_blank" rel="noopener" class="btn btn-wa">💬 Отправить в WhatsApp</a>
+            <button type="button" class="btn btn-max" onclick="submitToMax()">⚡ Отправить в MAX (копировать текст)</button>
+            <a id="waConstructorLink" href="https://wa.me/79823044420" target="_blank" rel="noopener" class="btn btn-wa">💬 Отправить в WhatsApp</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="routes">
+    <section id="online-diagnosis">
       <div class="container">
-        <div class="section-tag">Популярные направления</div>
-        <h2>Маршруты из Верхнего и Нижнего Уфалея</h2>
-        <p class="section-sub">Ориентировочное время в пути и расчёт стоимости на одного пассажира при поездке компанией из 4 человек.</p>
-
-        <div class="routes-grid">
-          <div class="route-card">
+        <div class="online-card">
+          <div class="online-grid">
             <div>
-              <div class="route-title">Екатеринбург</div>
-              <div class="route-meta">⏱ В пути ~ 2 ч – 2 ч 20 мин</div>
-              <p class="route-desc" style="margin-top: 8px;">Ж/д вокзал, автовокзал, медцентры, торговые центры и любой адрес в городе.</p>
+              <div class="section-tag">Помощь на расстоянии</div>
+              <h2>Онлайн-диагностика техники для жителей любых городов</h2>
+              <p style="color: var(--text-muted); margin-top: 8px;">
+                Звоните или пишите из любого региона: помогу разобраться в поломке по видеосвязи, фото или описанию, чтобы вы не переплачивали недобросовестным мастерам за несуществующие детали.
+              </p>
+              <ul class="online-steps">
+                <li><strong>Разбор по фото, видео и кодам ошибок</strong> — подскажу, какой узел вышел из строя.</li>
+                <li><strong>Подбор нужной запчасти</strong> — скажу точный артикул или параметры детали для покупки.</li>
+                <li><strong>Пошаговая подсказка</strong> — если поломка простая, помогу устранить её самостоятельно.</li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужна онлайн-диагностика техники (я из другого города).')">⚡ Записаться в MAX</button>
+                <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
+              </div>
             </div>
-            <div class="route-benefit">
-              Вчетвером: <strong>2 000 ₽ / чел.</strong> (в одну сторону) или <strong>2 500 ₽ / чел.</strong> (весь день).
-            </div>
-          </div>
 
-          <div class="route-card">
-            <div>
-              <div class="route-title">Аэропорт Кольцово</div>
-              <div class="route-meta">⏱ В пути ~ 2 ч – 2 ч 15 мин</div>
-              <p class="route-desc" style="margin-top: 8px;">Подача прямо ко входу в терминал вылета или встреча с табличкой по прилёте.</p>
-            </div>
-            <div class="route-benefit">
-              Вчетвером: <strong>2 000 ₽ / чел.</strong> — без пересадок с чемоданами на электричках и такси.
-            </div>
-          </div>
-
-          <div class="route-card">
-            <div>
-              <div class="route-title">Челябинск</div>
-              <div class="route-meta">⏱ В пути ~ 2 ч 30 мин – 2 ч 50 мин</div>
-              <p class="route-desc" style="margin-top: 8px;">Областные больницы, диагностические центры, вокзалы, вузы и адреса по городу.</p>
-            </div>
-            <div class="route-benefit">
-              Вчетвером: <strong>2 000 ₽ / чел.</strong> (в одну сторону) или <strong>2 500 ₽ / чел.</strong> (весь день).
-            </div>
-          </div>
-
-          <div class="route-card">
-            <div>
-              <div class="route-title">Аэропорт Баландино</div>
-              <div class="route-meta">⏱ В пути ~ 2 ч 40 мин – 3 ч</div>
-              <p class="route-desc" style="margin-top: 8px;">Комфортный прямой трансфер к утренним или дневным авиарейсам из Челябинска.</p>
-            </div>
-            <div class="route-benefit">
-              Вчетвером: <strong>2 000 ₽ / чел.</strong> за весь путь от вашего подъезда до терминала.
+            <div class="donate-box">
+              <div class="donate-title">💛 Донат за онлайн-диагностику</div>
+              <p class="donate-desc">
+                Если дистанционная консультация помогла решить проблему или сэкономить на ремонте, вы можете отправить донат на любую комфортную сумму.
+              </p>
+              <div class="sbp-box">
+                Перевод по СБП на номер мастера:
+                <span class="sbp-phone">+7 (982) 304-44-20</span>
+              </div>
+              <button type="button" class="btn btn-gold" style="width: 100%;" onclick="copyDonatePhone()">📋 Скопировать номер для доната</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="rules">
+    <section id="services">
       <div class="container">
-        <div class="section-tag">Условия поездки</div>
-        <h2>Важные правила для вашего комфорта</h2>
+        <div class="section-tag">Что я ремонтирую</div>
+        <h2>Основные направления ремонта на дому</h2>
+        <p class="section-sub">Аккуратно разбираю технику у вас дома, меняю изношенные узлы на проверенные детали и проверяю работу во всех режимах перед сдачей.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-top">
+              <span class="card-icon">🫧</span>
+              <span class="card-chip">Все популярные марки</span>
+            </div>
+            <h3>Ремонт стиральных машин</h3>
+            <p>Устраняю типовые и сложные неисправности без вывоза машины в мастерскую — в большинстве случаев ремонт занимает 1–2 часа.</p>
+            <ul class="check-list">
+              <li><strong>Замена ТЭНа и датчика температуры</strong> — если машина не греет воду или выбивает автомат.</li>
+              <li><strong>Замена сливного насоса (помпы)</strong> — когда вода остаётся в баке и не уходит при отжиме.</li>
+              <li><strong>Замена подшипников и сальника</strong> — убираю сильный гул, скрежет и люфт барабана.</li>
+              <li><strong>Устранение протечек</strong> — замена манжеты люка, патрубков, клапанов залива воды.</li>
+              <li><strong>Диагностика кодов ошибок</strong> — ремонт замка люка (УБЛ), щёток двигателя и электроники.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="card-icon">🍳</span>
+              <span class="card-chip">Безопасный электромонтаж</span>
+            </div>
+            <h3>Ремонт электроплит и духовок</h3>
+            <p>Восстанавливаю стабильный нагрев конфорок и духовых шкафов с соблюдением всех норм электробезопасности.</p>
+            <ul class="check-list">
+              <li><strong>Замена конфорок</strong> — чугунных блинов, спиральных и стеклокерамических (Hi-Light).</li>
+              <li><strong>Замена переключателей мощности</strong> — если конфорка не регулируется или не включается.</li>
+              <li><strong>Замена ТЭНов духовки</strong> — верхнего, нижнего, конвекционного нагрева и гриля.</li>
+              <li><strong>Ремонт внутренней проводки</strong> — замена обгоревших клемм, терморегуляторов и термостатов.</li>
+              <li><strong>Проверка подключения</strong> — диагностика силовой розетки, вилки и сетевого кабеля плиты.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <div class="container">
+        <div class="section-tag">Прозрачная стоимость</div>
+        <h2>Ориентировочные цены на популярные работы</h2>
+        <p class="section-sub">Точную сумму называю после проверки приборами до начала ремонта — цена не вырастет в процессе работы.</p>
+
+        <div class="price-table">
+          <div class="price-row">
+            <div>
+              <div class="price-name">Выезд и диагностика неисправности (Нижний и Верхний Уфалей)</div>
+              <div class="price-note">Бесплатно при согласии на дальнейший ремонт</div>
+            </div>
+            <div class="price-val">от 1 000 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена сливного насоса (помпы) стиральной машины</div>
+              <div class="price-note">Устранение проблемы, когда машина не сливает воду</div>
+            </div>
+            <div class="price-val">от 3 500 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена нагревательного элемента (ТЭНа) и датчика</div>
+              <div class="price-note">Если вода остаётся холодной или выбивает пробки</div>
+            </div>
+            <div class="price-val">от 3 500 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена замка люка (УБЛ), щёток двигателя или манжеты</div>
+              <div class="price-note">Восстановление блокировки дверцы, вращения барабана и герметичности</div>
+            </div>
+            <div class="price-val">от 3 500 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена подшипников и сальника бака</div>
+              <div class="price-note">Полная разборка бака и устранение сильного гула при отжиме</div>
+            </div>
+            <div class="price-val">от 13 000 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена конфорки или переключателя мощности электроплиты</div>
+              <div class="price-note">Чугунные блины, Hi-Light и ступенчатые регуляторы нагрева</div>
+            </div>
+            <div class="price-val">от 3 500 ₽</div>
+          </div>
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">Замена ТЭНа духового шкафа или термостата</div>
+              <div class="price-note">Восстановление верхнего, нижнего или конвекционного нагрева</div>
+            </div>
+            <div class="price-val">от 3 500 ₽</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="geography">
+      <div class="container">
+        <div class="geo-box">
+          <div class="section-tag">География работы</div>
+          <h2>Выезд на дом в Нижнем и Верхнем Уфалее • Онлайн по всей России</h2>
+          <p class="section-sub" style="margin-bottom: 0;">Живу в Нижнем Уфалее, лично выезжаю на ремонт по Нижнему и Верхнему Уфалею. Для жителей других городов провожу дистанционную диагностику по видео и фото.</p>
+          <div class="geo-tags">
+            <span class="geo-tag">📍 пос. Нижний Уфалей</span>
+            <span class="geo-tag">📍 г. Верхний Уфалей</span>
+            <span class="geo-tag remote">🌐 Другие города — онлайн-диагностика</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages">
+      <div class="container">
+        <div class="section-tag">Почему обращаются ко мне</div>
+        <h2>Честный подход частного мастера</h2>
 
         <div class="grid-4" style="margin-top: 20px;">
           <div class="feat-card">
-            <span class="feat-icon">🌅</span>
-            <h3>Утро и день</h3>
-            <p>Выполняю утренние и дневные рейсы — выезжаем со свежими силами, без ночной усталости за рулём.</p>
+            <span class="feat-icon">🏠</span>
+            <h3>Ремонт на дому</h3>
+            <p>Не нужно никуда везти тяжёлую технику — я приезжаю со всем необходимым инструментом прямо к вам.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">🚫</span>
-            <h3>Строго без животных</h3>
-            <p>В салоне никогда не перевозятся животные — гарантирую чистоту и отсутствие аллергенов и шерсти.</p>
+            <span class="feat-icon">🎒</span>
+            <h3>Запчасти с собой</h3>
+            <p>Везу ходовые ТЭНы, помпы, конфорки и переключатели в багажнике, чтобы починить технику сразу.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">🚭</span>
-            <h3>Некурящий салон</h3>
-            <p>В автомобиле не курят — свежесть в салоне и приятная температура на протяжении всей дороги.</p>
+            <span class="feat-icon">📸</span>
+            <h3>Консультация по фото</h3>
+            <p>Пришлите фото шильдика модели, кода ошибки или детали — я заранее подскажу причину и стоимость.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">🎬</span>
-            <h3>Медиа в дороге</h3>
-            <p>В машине установлен аудио/видео экран — можно включить музыку или фильм в длительной поездке.</p>
+            <span class="feat-icon">🤝</span>
+            <h3>Личная гарантия</h3>
+            <p>Отвечаю за результат своим именем: согласовываю цену до начала работ и даю гарантию на заменённые узлы.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="faq">
+    <section id="steps">
       <div class="container">
-        <div class="section-tag">Частые вопросы</div>
-        <h2>Ответы перед бронированием поездки</h2>
+        <div class="section-tag">Порядок работы</div>
+        <h2>Как проходит ремонт</h2>
 
-        <div class="faq-list" style="margin-top: 20px;">
-          <details class="faq-item">
-            <summary>Сколько багажа поместится в машину?</summary>
-            <p>У Toyota Corolla вместительный багажник седана: свободно помещаются 2–3 больших чемодана или несколько дорожных сумок и рюкзаков. Если планируете везти крупногабаритные вещи (например, коляску или коробки), предупредите заранее при бронировании.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Как происходит ожидание при тарифе «На весь день» (10 000 ₽)?</summary>
-            <p>Я привожу вас по нужному адресу (в клинику, на вокзал, в торговый центр или по делам) и остаюсь на связи в городе. Когда вы освободитесь, подаю машину ко входу и везу обратно в Верхний или Нижний Уфалей. При необходимости можем заехать по пути в 1–2 дополнительных места в пределах города.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Можно ли ехать с детьми? Есть ли детские кресла?</summary>
-            <p>Да, поездки с детьми возможны (в рамках общей вместимости до 4 пассажиров). Если ребёнку требуется детское автокресло или бустер, пожалуйста, укажите возраст ребёнка при заказе — согласуем установку удерживающего устройства заранее.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>За сколько дней лучше бронировать и нужна ли предоплата?</summary>
-            <p>Рекомендую бронировать поездку за 1–3 дня, чтобы нужное утреннее или дневное время точно было свободно. Для обычных поездок из Уфалея предоплата не требуется — расчёт происходит по факту поездки. При встрече из аэропорта или другого города возможна символическая бронь по договорённости.</p>
-          </details>
+        <div class="steps-grid" style="margin-top: 20px;">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Опишите проблему или пришлите фото</h3>
+            <p>Напишите мне в WhatsApp или MAX, что случилось с техникой, или позвоните. При возможности приложите фото модели или ошибки на дисплее.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Диагностика и точная цена до ремонта</h3>
+            <p>Приезжаю в удобное для вас время, проверяю узел приборами и называю итоговую стоимость работы с запчастью до начала ремонта.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Ремонт, проверка и гарантия</h3>
+            <p>Меняю неисправную деталь, вместе с вами запускаю тестовый цикл нагрева или слива и оставляю личную гарантию на выполненную работу.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -913,14 +981,14 @@
     <section id="contact">
       <div class="container">
         <div class="cta-box">
-          <h2>Планируете поездку? Напишите или позвоните мне</h2>
-          <p>Уточню свободное время на нужную дату и зафиксирую стоимость поездки до выезда.</p>
+          <h2>Техника вышла из строя? Напишите или позвоните мне</h2>
+          <p>Расскажите, что произошло со стиральной машиной или электроплитой — сориентирую по стоимости выезда в Уфалее или проведу онлайн-диагностику.</p>
           <div class="btn-group">
-            <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Хочу уточнить свободное время для поездки.')">⚡ Написать в MAX</button>
-            <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
+            <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
+            <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужен ремонт техники.')">⚡ Написать в MAX</button>
             <a href="tel:+79823044420" class="btn btn-call">📞 Позвонить напрямую</a>
           </div>
-          <div class="cta-note">Прямой контакт водителя Романа без диспетчеров и комиссий агрегаторов.</div>
+          <div class="cta-note">Связь напрямую с мастером Романом в один клик через кнопку мессенджера или звонка.</div>
         </div>
       </div>
     </section>
@@ -928,11 +996,10 @@
 
   <footer>
     <div class="container footer-inner">
-      <div class="copyright">© 2026 Роман водитель — Междугородние поездки на белой Toyota Corolla</div>
+      <div class="copyright">© 2026 Роман мастер — Частный ремонт стиральных машин и электроплит</div>
       <nav class="page-switcher" aria-label="Переключение разделов в подвале">
-        <a href="index.html" class="switch-btn">🔧 Бытовая техника</a>
+        <a href="index.html" class="switch-btn active">🔧 Бытовая техника</a>
         <a href="pc.html" class="switch-btn">💻 Компьютеры и ноутбуки</a>
-        <a href="voditel.html" class="switch-btn active">🚘 Личный водитель</a>
       </nav>
     </div>
   </footer>
@@ -942,24 +1009,61 @@
   <script>
     const MAX_URL = "https://max.ru/u/f9LHodD0cOLV-u43aC1c77Zv0kNnSQiimHVHNhE6wuB4j6na7NrMC-LQho8";
     const WA_BASE = "https://wa.me/79823044420?text=";
+    const DONATE_PHONE = "+79823044420";
 
-    function buildTripText() {
-      const route = document.getElementById("routeSelect").value;
-      const tariff = document.getElementById("tariffSelect").value;
-      const date = document.getElementById("tripDate").value.trim();
-      const passengers = document.getElementById("passengersSelect").value;
+    const symptomsData = {
+      "Стиральная машина": [
+        "Не сливает воду",
+        "Не греет воду",
+        "Сильно шумит / гремит при отжиме",
+        "Не включается / выдаёт ошибку",
+        "Подтекает вода",
+        "Не блокируется люк / не крутит барабан",
+        "Другая проблема"
+      ],
+      "Электроплита / духовой шкаф": [
+        "Не греет конфорка",
+        "Конфорка не регулируется (греет на максимум)",
+        "Не работает духовка (верх / низ)",
+        "Выбивает автомат при включении",
+        "Запах гари / оплавилась проводка или розетка",
+        "Другая проблема"
+      ]
+    };
 
-      let text = "Здравствуйте, Роман! Хочу забронировать поездку.\n• Маршрут: " + route + "\n• Тариф: " + tariff + "\n• Пассажиры: " + passengers + " (без животных)";
-      if (date) {
-        text += "\n• Дата и время: " + date;
+    function updateSymptoms() {
+      const type = document.getElementById("applianceType").value;
+      const symptomSelect = document.getElementById("symptomSelect");
+      const list = symptomsData[type] || [];
+
+      symptomSelect.innerHTML = "";
+      list.forEach(item => {
+        const opt = document.createElement("option");
+        opt.value = item;
+        opt.textContent = item;
+        symptomSelect.appendChild(opt);
+      });
+
+      updatePreview();
+    }
+
+    function buildRequestText() {
+      const format = document.getElementById("formatType").value;
+      const type = document.getElementById("applianceType").value;
+      const symptom = document.getElementById("symptomSelect").value;
+      const brand = document.getElementById("brandModel").value.trim();
+
+      let text = "Здравствуйте, Роман! Нужна помощь по ремонту.\n• Формат: " + format + "\n• Техника: " + type + "\n• Проблема: " + symptom;
+      if (brand) {
+        text += "\n• Модель / город: " + brand;
       }
       return text;
     }
 
-    function updateTripPreview() {
-      const text = buildTripText();
-      document.getElementById("tripPreview").textContent = text;
-      document.getElementById("waTripLink").href = WA_BASE + encodeURIComponent(text);
+    function updatePreview() {
+      const text = buildRequestText();
+      document.getElementById("messagePreview").textContent = text;
+      document.getElementById("waConstructorLink").href = WA_BASE + encodeURIComponent(text);
     }
 
     function copyTextToClipboard(text) {
@@ -990,8 +1094,8 @@
       }, 3500);
     }
 
-    function submitTripToMax() {
-      const text = buildTripText();
+    function submitToMax() {
+      const text = buildRequestText();
       copyTextToClipboard(text).finally(() => {
         showToast("Текст скопирован — вставьте его в чат MAX");
         setTimeout(() => {
@@ -1009,7 +1113,13 @@
       });
     }
 
-    document.addEventListener("DOMContentLoaded", updateTripPreview);
+    function copyDonatePhone() {
+      copyTextToClipboard(DONATE_PHONE).finally(() => {
+        showToast("Номер +79823044420 скопирован для перевода по СБП");
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", updateSymptoms);
   </script>
 </body>
 </html>
