@@ -3,8 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Роман мастер — Ремонт стиральных машин и электроплит в Нижнем и Верхнем Уфалее</title>
-  <meta name="description" content="Частный мастер Роман. Ремонт стиральных машин, электроплит и духовок на дому в Нижнем и Верхнем Уфалее без посредников, а также онлайн-диагностика по видео и фото.">
+  <title>Ремонт стиральных машин и плит — мастер Роман | Уфалей</title>
+  <meta name="description" content="Частный мастер Роман: ремонт стиральных машин, электроплит и духовок на дому в Нижнем и Верхнем Уфалее. Онлайн-диагностика по РФ. Выезд, честная цена, гарантия.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="canonical" href="https://ranminrf.github.io/uslugi/index.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b0f17'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle'%3E%F0%9F%94%A7%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ремонт стиральных машин и плит — мастер Роман | Уфалей">
+  <meta property="og:description" content="Выезд на дом в Нижнем и Верхнем Уфалее. Онлайн-диагностика по РФ. Честная цена, гарантия.">
+  <meta property="og:url" content="https://ranminrf.github.io/uslugi/index.html">
+  <meta property="og:image" content="https://ranminrf.github.io/uslugi/og-cover.png">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Роман мастер — ремонт бытовой техники",
+    "image": "https://ranminrf.github.io/uslugi/og-cover.png",
+    "url": "https://ranminrf.github.io/uslugi/index.html",
+    "telephone": "+79823044420",
+    "priceRange": "от 1000 ₽",
+    "areaServed": [
+      {"@type": "City", "name": "Нижний Уфалей"},
+      {"@type": "City", "name": "Верхний Уфалей"}
+    ],
+    "address": {"@type": "PostalAddress", "addressLocality": "Нижний Уфалей", "addressCountry": "RU"},
+    "serviceType": ["Ремонт стиральных машин", "Ремонт электроплит", "Ремонт духовых шкафов", "Онлайн-диагностика"]
+  }
+  </script>
   <style>
     :root {
       --bg-main: #0b0f17;
@@ -13,7 +40,7 @@
       --bg-input: #0e141e;
       --border-color: #243044;
       --text-main: #f1f5f9;
-      --text-muted: #94a3b8;
+      --text-muted: #a8b6cc;
       --gold: #f5b942;
       --gold-dark: #d99b26;
       --blue: #38bdf8;
@@ -22,13 +49,8 @@
       --radius: 16px;
       --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
       background-color: var(--bg-main);
@@ -36,647 +58,205 @@
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
-
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 18px; }
     header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
+      position: sticky; top: 0; z-index: 100;
       background: rgba(11, 15, 23, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-color);
       padding: 14px 0;
     }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--text-main);
-    }
-
+    .header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; color: var(--text-main); }
     .brand-badge {
       background: rgba(245, 185, 66, 0.14);
       border: 1px solid rgba(245, 185, 66, 0.35);
       color: var(--gold);
-      padding: 4px 10px;
-      border-radius: 10px;
-      font-size: 0.95rem;
+      padding: 4px 10px; border-radius: 10px; font-size: 0.95rem;
     }
-
     .page-switcher {
-      display: inline-flex;
-      background: var(--bg-card);
+      display: inline-flex; background: var(--bg-card);
       border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 4px;
-      gap: 4px;
-      flex-wrap: wrap;
+      border-radius: 12px; padding: 4px; gap: 4px; flex-wrap: wrap;
     }
-
     .switch-btn {
-      padding: 8px 14px;
-      border-radius: 9px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      transition: all 0.2s ease;
+      padding: 8px 14px; border-radius: 9px; font-size: 0.9rem; font-weight: 600;
+      color: var(--text-muted); transition: all 0.2s ease;
     }
-
-    .switch-btn:hover {
-      color: var(--text-main);
-    }
-
+    .switch-btn:hover { color: var(--text-main); }
+    .switch-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
     .switch-btn.active {
       background: linear-gradient(135deg, rgba(245, 185, 66, 0.2), rgba(56, 189, 248, 0.15));
       color: var(--gold);
       border: 1px solid rgba(245, 185, 66, 0.4);
     }
-
     .hero {
       padding: 48px 0 36px;
       background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 50%),
                   radial-gradient(circle at top left, rgba(245, 185, 66, 0.08), transparent 50%);
     }
-
     .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-flex; align-items: center; gap: 8px;
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(16, 185, 129, 0.35);
-      color: var(--emerald);
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 18px;
+      color: var(--emerald); font-size: 0.88rem; font-weight: 600;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
     }
-
     h1 {
-      font-size: clamp(1.85rem, 4vw, 2.75rem);
-      line-height: 1.2;
-      font-weight: 800;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
+      font-size: clamp(1.85rem, 4vw, 2.75rem); line-height: 1.2;
+      font-weight: 800; margin-bottom: 16px; letter-spacing: -0.02em;
     }
-
-    .hero-desc {
-      font-size: 1.08rem;
-      color: var(--text-muted);
-      max-width: 740px;
-      margin-bottom: 24px;
-    }
-
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 28px;
-    }
-
+    .hero-desc { font-size: 1.08rem; color: var(--text-muted); max-width: 740px; margin-bottom: 24px; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
     .mini-badge {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      padding: 8px 14px;
-      border-radius: 12px;
-      font-size: 0.92rem;
-      color: var(--text-main);
+      background: var(--bg-card); border: 1px solid var(--border-color);
+      padding: 8px 14px; border-radius: 12px; font-size: 0.92rem; color: var(--text-main);
     }
-
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
+    .btn-group { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.96rem;
-      cursor: pointer;
-      border: none;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 12px; font-weight: 700; font-size: 0.96rem;
+      cursor: pointer; border: none;
       transition: transform 0.15s ease, opacity 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .btn:active {
-      transform: scale(0.98);
-    }
-
-    .btn-wa {
-      background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
-      color: #ffffff;
-      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
-    }
-
-    .btn-max {
-      background: linear-gradient(135deg, #38bdf8, #2563eb);
-      color: #ffffff;
-      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
-    }
-
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
-      color: #0b0f17;
-      box-shadow: 0 6px 20px rgba(245, 185, 66, 0.25);
-    }
-
-    .btn-call {
-      background: var(--bg-card);
-      border: 1px solid rgba(245, 185, 66, 0.45);
-      color: var(--gold);
-    }
-
-    .btn:hover {
-      opacity: 0.93;
-    }
-
-    section {
-      padding: 36px 0;
-    }
-
-    .section-tag {
-      color: var(--blue);
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 6px;
-    }
-
-    h2 {
-      font-size: clamp(1.45rem, 3vw, 2rem);
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    .section-sub {
-      color: var(--text-muted);
-      margin-bottom: 24px;
-      max-width: 700px;
-    }
-
+    .btn:active { transform: scale(0.98); }
+    .btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .btn-wa { background: linear-gradient(135deg, var(--emerald), var(--emerald-dark)); color: #fff; box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25); }
+    .btn-max { background: linear-gradient(135deg, #38bdf8, #2563eb); color: #fff; box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: #0b0f17; box-shadow: 0 6px 20px rgba(245, 185, 66, 0.25); }
+    .btn-call { background: var(--bg-card); border: 1px solid rgba(245, 185, 66, 0.45); color: var(--gold); }
+    .btn:hover { opacity: 0.93; }
+    section { padding: 36px 0; }
+    .section-tag { color: var(--blue); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+    h2 { font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 800; margin-bottom: 10px; }
+    .section-sub { color: var(--text-muted); margin-bottom: 24px; max-width: 700px; }
     .constructor-card {
       background: linear-gradient(160deg, #151e2d 0%, #101622 100%);
       border: 1px solid rgba(245, 185, 66, 0.35);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
+      border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow);
     }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-bottom: 18px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--gold); margin-bottom: 8px; }
     .form-control {
-      width: 100%;
-      background: var(--bg-input);
-      border: 1px solid var(--border-color);
-      color: var(--text-main);
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-size: 0.96rem;
-      outline: none;
-      transition: border-color 0.2s ease;
+      width: 100%; background: var(--bg-input); border: 1px solid var(--border-color);
+      color: var(--text-main); padding: 12px 14px; border-radius: 12px; font-size: 0.96rem;
+      outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .form-control:focus {
-      border-color: var(--blue);
-    }
-
-    .preview-box {
-      background: rgba(11, 15, 23, 0.75);
-      border: 1px dashed var(--border-color);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 18px;
-    }
-
-    .preview-label {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .preview-text {
-      font-size: 0.94rem;
-      color: var(--text-main);
-      white-space: pre-line;
-    }
-
+    .form-control:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2); }
+    .preview-box { background: rgba(11, 15, 23, 0.75); border: 1px dashed var(--border-color); border-radius: 12px; padding: 14px; margin-bottom: 18px; }
+    .preview-label { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px; }
+    .preview-text { font-size: 0.94rem; color: var(--text-main); white-space: pre-line; }
     .online-card {
       background: linear-gradient(145deg, #152236 0%, #111827 100%);
       border: 1px solid rgba(56, 189, 248, 0.4);
-      border-radius: var(--radius);
-      padding: 28px 24px;
-      box-shadow: var(--shadow);
+      border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow);
     }
-
-    .online-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-
-    .online-steps {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin: 16px 0 22px;
-    }
-
-    .online-steps li {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      padding-left: 24px;
-      position: relative;
-    }
-
-    .online-steps li::before {
-      content: "🎥";
-      position: absolute;
-      left: 0;
-      font-size: 0.9rem;
-    }
-
-    .online-steps strong {
-      color: var(--text-main);
-    }
-
+    .online-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: center; }
+    .online-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 16px 0 22px; }
+    .online-steps li { font-size: 0.95rem; color: var(--text-muted); padding-left: 24px; position: relative; }
+    .online-steps li::before { content: "🎥"; position: absolute; left: 0; font-size: 0.9rem; }
+    .online-steps strong { color: var(--text-main); }
     .donate-box {
-      background: rgba(11, 15, 23, 0.8);
-      border: 1px solid rgba(245, 185, 66, 0.4);
-      border-radius: 14px;
-      padding: 20px;
-      text-align: center;
+      background: rgba(11, 15, 23, 0.8); border: 1px solid rgba(245, 185, 66, 0.4);
+      border-radius: 14px; padding: 20px; text-align: center;
     }
-
-    .donate-title {
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
-    .donate-desc {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
+    .donate-title { font-size: 1.12rem; font-weight: 800; color: var(--gold); margin-bottom: 8px; }
+    .donate-desc { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; }
     .sbp-box {
-      background: var(--bg-card);
-      border: 1px dashed var(--border-color);
-      border-radius: 10px;
-      padding: 10px 12px;
-      margin-bottom: 14px;
-      font-size: 0.9rem;
-      color: var(--text-main);
+      background: var(--bg-card); border: 1px dashed var(--border-color);
+      border-radius: 10px; padding: 10px 12px; margin-bottom: 14px; font-size: 0.9rem;
     }
-
-    .sbp-phone {
-      font-size: 1.08rem;
-      font-weight: 800;
-      color: var(--emerald);
-      display: block;
-      margin-top: 2px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
+    .sbp-phone { font-size: 1.08rem; font-weight: 800; color: var(--emerald); display: block; margin-top: 2px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 24px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      background: var(--bg-card); border: 1px solid var(--border-color);
+      border-radius: var(--radius); padding: 24px;
+      transition: border-color 0.2s ease;
     }
-
-    .card:hover {
-      border-color: rgba(56, 189, 248, 0.4);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-
-    .card-icon {
-      font-size: 1.8rem;
-    }
-
-    .card-chip {
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--blue);
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
-      color: var(--text-main);
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 16px;
-    }
-
-    .check-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .check-list li {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      padding-left: 22px;
-      position: relative;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--emerald);
-      font-weight: 700;
-    }
-
-    .check-list strong {
-      color: var(--text-main);
-    }
-
-    .price-table {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .price-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 16px 22px;
-      border-bottom: 1px solid var(--border-color);
-    }
-
-    .price-row:last-child {
-      border-bottom: none;
-    }
-
-    .price-name {
-      font-weight: 600;
-      color: var(--text-main);
-    }
-
-    .price-note {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
+    .card:hover { border-color: rgba(56, 189, 248, 0.4); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .card-icon { font-size: 1.8rem; }
+    .card-chip { font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 8px; background: rgba(56, 189, 248, 0.12); color: var(--blue); }
+    .card h3 { font-size: 1.25rem; margin-bottom: 10px; color: var(--text-main); }
+    .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 16px; }
+    .check-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .check-list li { font-size: 0.94rem; color: var(--text-muted); padding-left: 22px; position: relative; }
+    .check-list li::before { content: "✓"; position: absolute; left: 0; color: var(--emerald); font-weight: 700; }
+    .check-list strong { color: var(--text-main); }
+    .price-table { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius); overflow: hidden; }
+    .price-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 22px; border-bottom: 1px solid var(--border-color); }
+    .price-row:last-child { border-bottom: none; }
+    .price-name { font-weight: 600; color: var(--text-main); }
+    .price-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
     .price-val {
-      font-weight: 800;
-      font-size: 1.05rem;
-      color: var(--gold);
-      white-space: nowrap;
-      background: rgba(245, 185, 66, 0.1);
-      border: 1px solid rgba(245, 185, 66, 0.25);
-      padding: 6px 12px;
-      border-radius: 10px;
+      font-weight: 800; font-size: 1.05rem; color: var(--gold); white-space: nowrap;
+      background: rgba(245, 185, 66, 0.1); border: 1px solid rgba(245, 185, 66, 0.25);
+      padding: 6px 12px; border-radius: 10px;
     }
-
     .geo-box {
       background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(56, 189, 248, 0.08));
       border: 1px solid rgba(16, 185, 129, 0.3);
-      border-radius: var(--radius);
-      padding: 24px;
+      border-radius: var(--radius); padding: 24px;
     }
-
-    .geo-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-
+    .geo-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .geo-tag {
-      background: var(--bg-card);
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      padding: 8px 16px;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      font-weight: 700;
+      background: var(--bg-card); border: 1px solid var(--gold); color: var(--gold);
+      padding: 8px 16px; border-radius: 10px; font-size: 0.95rem; font-weight: 700;
     }
-
-    .geo-tag.remote {
-      border-color: var(--blue);
-      color: var(--blue);
-    }
-
-    .grid-4 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    .feat-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 20px;
-    }
-
-    .feat-icon {
-      font-size: 1.6rem;
-      margin-bottom: 10px;
-      display: block;
-    }
-
-    .feat-card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
-    }
-
-    .feat-card p {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
-    }
-
-    .step-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-
+    .geo-tag.remote { border-color: var(--blue); color: var(--blue); }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .feat-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius); padding: 20px; }
+    .feat-icon { font-size: 1.6rem; margin-bottom: 10px; display: block; }
+    .feat-card h3 { font-size: 1.08rem; margin-bottom: 6px; }
+    .feat-card p { font-size: 0.9rem; color: var(--text-muted); }
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .step-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius); padding: 22px; }
     .step-num {
-      display: inline-block;
-      font-size: 0.95rem;
-      font-weight: 800;
-      color: var(--gold);
-      background: rgba(245, 185, 66, 0.14);
-      padding: 4px 10px;
-      border-radius: 8px;
-      margin-bottom: 12px;
+      display: inline-block; font-size: 0.95rem; font-weight: 800; color: var(--gold);
+      background: rgba(245, 185, 66, 0.14); padding: 4px 10px; border-radius: 8px; margin-bottom: 12px;
     }
-
-    .step-card h3 {
-      font-size: 1.1rem;
-      margin-bottom: 8px;
-    }
-
-    .step-card p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
+    .step-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.92rem; color: var(--text-muted); }
     .cta-box {
       background: linear-gradient(135deg, #162032, #111827);
       border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: var(--radius);
-      padding: 32px 24px;
-      text-align: center;
+      border-radius: var(--radius); padding: 32px 24px; text-align: center;
     }
-
-    .cta-box h2 {
-      margin-bottom: 10px;
-    }
-
-    .cta-box p {
-      color: var(--text-muted);
-      max-width: 620px;
-      margin: 0 auto 22px;
-    }
-
-    .cta-box .btn-group {
-      justify-content: center;
-    }
-
-    .cta-note {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 14px;
-    }
-
-    footer {
-      border-top: 1px solid var(--border-color);
-      padding: 28px 0 40px;
-      margin-top: 24px;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .copyright {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
+    .cta-box h2 { margin-bottom: 10px; }
+    .cta-box p { color: var(--text-muted); max-width: 620px; margin: 0 auto 22px; }
+    .cta-box .btn-group { justify-content: center; }
+    .cta-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 14px; }
+    footer { border-top: 1px solid var(--border-color); padding: 28px 0 40px; margin-top: 24px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .copyright { font-size: 0.9rem; color: var(--text-muted); }
     .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
+      position: fixed; bottom: 24px; left: 50%;
       transform: translateX(-50%) translateY(100px);
-      background: #10b981;
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.94rem;
-      padding: 14px 22px;
-      border-radius: 12px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-      z-index: 9999;
-      opacity: 0;
-      transition: all 0.3s ease;
-      text-align: center;
-      max-width: 90vw;
+      background: #10b981; color: #fff; font-weight: 700; font-size: 0.94rem;
+      padding: 14px 22px; border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); z-index: 9999;
+      opacity: 0; transition: all 0.3s ease; text-align: center; max-width: 90vw;
     }
-
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+    .to-top {
+      position: fixed; right: 16px; bottom: 16px; z-index: 90;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--bg-card); border: 1px solid var(--border-color);
+      color: var(--gold); font-size: 1.2rem; cursor: pointer;
+      display: none; align-items: center; justify-content: center;
+      box-shadow: var(--shadow);
     }
-
-    @media (max-width: 768px) {
-      .online-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
+    .to-top.show { display: flex; }
+    .to-top:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    @media (max-width: 768px) { .online-grid { grid-template-columns: 1fr; } }
     @media (max-width: 600px) {
-      .price-row {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
-      }
-      .btn {
-        width: 100%;
-      }
+      .price-row { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
     }
   </style>
 </head>
@@ -684,11 +264,9 @@
 
   <header>
     <div class="container header-inner">
-      <div class="brand">
-        <span class="brand-badge">🔧 Роман мастер</span>
-      </div>
+      <div class="brand"><span class="brand-badge">🔧 Роман мастер</span></div>
       <nav class="page-switcher" aria-label="Переключение разделов">
-        <a href="index.html" class="switch-btn active">🔧 Бытовая техника</a>
+        <a href="index.html" class="switch-btn active" aria-current="page">🔧 Бытовая техника</a>
         <a href="pc.html" class="switch-btn">💻 Компьютеры и ноутбуки</a>
       </nav>
     </div>
@@ -709,7 +287,7 @@
         </div>
         <div class="btn-group">
           <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
-          <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужна консультация по ремонту техники.')">⚡ Написать в MAX</button>
+          <button type="button" class="btn btn-max" data-max-text="Здравствуйте, Роман! Нужна консультация по ремонту техники.">⚡ Написать в MAX</button>
           <a href="tel:+79823044420" class="btn btn-call">📞 Позвонить мастеру</a>
         </div>
       </div>
@@ -725,38 +303,35 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="formatType">1. Формат обращения</label>
-              <select id="formatType" class="form-control" onchange="updatePreview()">
+              <select id="formatType" class="form-control">
                 <option value="Выезд на дом (Нижний / Верхний Уфалей)">Выезд на дом (Нижний / Верхний Уфалей)</option>
                 <option value="Онлайн-диагностика (другой город)">Онлайн-диагностика (другой город)</option>
               </select>
             </div>
-
             <div class="form-group">
               <label for="applianceType">2. Какая техника?</label>
-              <select id="applianceType" class="form-control" onchange="updateSymptoms()">
+              <select id="applianceType" class="form-control">
                 <option value="Стиральная машина">Стиральная машина</option>
                 <option value="Электроплита / духовой шкаф">Электроплита / духовой шкаф</option>
               </select>
             </div>
-
             <div class="form-group">
               <label for="symptomSelect">3. Что произошло (симптом)?</label>
-              <select id="symptomSelect" class="form-control" onchange="updatePreview()"></select>
+              <select id="symptomSelect" class="form-control"></select>
             </div>
-
             <div class="form-group">
               <label for="brandModel">4. Марка, модель или город (необязательно)</label>
-              <input type="text" id="brandModel" class="form-control" placeholder="Например: Indesit, Екатеринбург" oninput="updatePreview()">
+              <input type="text" id="brandModel" class="form-control" placeholder="Например: Indesit, Екатеринбург">
             </div>
           </div>
 
           <div class="preview-box">
             <div class="preview-label">Текст вашей заявки (будет отправлен Роману):</div>
-            <div id="messagePreview" class="preview-text"></div>
+            <div id="messagePreview" class="preview-text" aria-live="polite"></div>
           </div>
 
           <div class="btn-group">
-            <button type="button" class="btn btn-max" onclick="submitToMax()">⚡ Отправить в MAX (копировать текст)</button>
+            <button type="button" class="btn btn-max" id="submitMaxBtn">⚡ Отправить в MAX</button>
             <a id="waConstructorLink" href="https://wa.me/79823044420" target="_blank" rel="noopener" class="btn btn-wa">💬 Отправить в WhatsApp</a>
           </div>
         </div>
@@ -779,7 +354,7 @@
                 <li><strong>Пошаговая подсказка</strong> — если поломка простая, помогу устранить её самостоятельно.</li>
               </ul>
               <div class="btn-group">
-                <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужна онлайн-диагностика техники (я из другого города).')">⚡ Записаться в MAX</button>
+                <button type="button" class="btn btn-max" data-max-text="Здравствуйте, Роман! Нужна онлайн-диагностика техники (я из другого города).">⚡ Записаться в MAX</button>
                 <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
               </div>
             </div>
@@ -793,7 +368,7 @@
                 Перевод по СБП на номер мастера:
                 <span class="sbp-phone">+7 (982) 304-44-20</span>
               </div>
-              <button type="button" class="btn btn-gold" style="width: 100%;" onclick="copyDonatePhone()">📋 Скопировать номер для доната</button>
+              <button type="button" class="btn btn-gold" style="width: 100%;" id="copyDonateBtn">📋 Скопировать номер для доната</button>
             </div>
           </div>
         </div>
@@ -809,7 +384,7 @@
         <div class="grid-2">
           <div class="card">
             <div class="card-top">
-              <span class="card-icon">🫧</span>
+              <span class="card-icon" aria-hidden="true">🧺</span>
               <span class="card-chip">Все популярные марки</span>
             </div>
             <h3>Ремонт стиральных машин</h3>
@@ -825,7 +400,7 @@
 
           <div class="card">
             <div class="card-top">
-              <span class="card-icon">🍳</span>
+              <span class="card-icon" aria-hidden="true">🍳</span>
               <span class="card-chip">Безопасный электромонтаж</span>
             </div>
             <h3>Ремонт электроплит и духовок</h3>
@@ -856,7 +431,6 @@
             </div>
             <div class="price-val">от 1 000 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена сливного насоса (помпы) стиральной машины</div>
@@ -864,7 +438,6 @@
             </div>
             <div class="price-val">от 3 500 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена нагревательного элемента (ТЭНа) и датчика</div>
@@ -872,7 +445,6 @@
             </div>
             <div class="price-val">от 3 500 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена замка люка (УБЛ), щёток двигателя или манжеты</div>
@@ -880,7 +452,6 @@
             </div>
             <div class="price-val">от 3 500 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена подшипников и сальника бака</div>
@@ -888,7 +459,6 @@
             </div>
             <div class="price-val">от 13 000 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена конфорки или переключателя мощности электроплиты</div>
@@ -896,7 +466,6 @@
             </div>
             <div class="price-val">от 3 500 ₽</div>
           </div>
-
           <div class="price-row">
             <div>
               <div class="price-name">Замена ТЭНа духового шкафа или термостата</div>
@@ -930,22 +499,22 @@
 
         <div class="grid-4" style="margin-top: 20px;">
           <div class="feat-card">
-            <span class="feat-icon">🏠</span>
+            <span class="feat-icon" aria-hidden="true">🏠</span>
             <h3>Ремонт на дому</h3>
             <p>Не нужно никуда везти тяжёлую технику — я приезжаю со всем необходимым инструментом прямо к вам.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">🎒</span>
+            <span class="feat-icon" aria-hidden="true">🎒</span>
             <h3>Запчасти с собой</h3>
             <p>Везу ходовые ТЭНы, помпы, конфорки и переключатели в багажнике, чтобы починить технику сразу.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">📸</span>
+            <span class="feat-icon" aria-hidden="true">📸</span>
             <h3>Консультация по фото</h3>
             <p>Пришлите фото шильдика модели, кода ошибки или детали — я заранее подскажу причину и стоимость.</p>
           </div>
           <div class="feat-card">
-            <span class="feat-icon">🤝</span>
+            <span class="feat-icon" aria-hidden="true">🤝</span>
             <h3>Личная гарантия</h3>
             <p>Отвечаю за результат своим именем: согласовываю цену до начала работ и даю гарантию на заменённые узлы.</p>
           </div>
@@ -985,7 +554,7 @@
           <p>Расскажите, что произошло со стиральной машиной или электроплитой — сориентирую по стоимости выезда в Уфалее или проведу онлайн-диагностику.</p>
           <div class="btn-group">
             <a href="https://wa.me/79823044420?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8." target="_blank" rel="noopener" class="btn btn-wa">💬 Написать в WhatsApp</a>
-            <button type="button" class="btn btn-max" onclick="sendQuickMax('Здравствуйте, Роман! Нужен ремонт техники.')">⚡ Написать в MAX</button>
+            <button type="button" class="btn btn-max" data-max-text="Здравствуйте, Роман! Нужен ремонт техники.">⚡ Написать в MAX</button>
             <a href="tel:+79823044420" class="btn btn-call">📞 Позвонить напрямую</a>
           </div>
           <div class="cta-note">Связь напрямую с мастером Романом в один клик через кнопку мессенджера или звонка.</div>
@@ -996,15 +565,16 @@
 
   <footer>
     <div class="container footer-inner">
-      <div class="copyright">© 2026 Роман мастер — Частный ремонт стиральных машин и электроплит</div>
+      <div class="copyright">© <span id="year"></span> Роман мастер — Частный ремонт стиральных машин и электроплит</div>
       <nav class="page-switcher" aria-label="Переключение разделов в подвале">
-        <a href="index.html" class="switch-btn active">🔧 Бытовая техника</a>
+        <a href="index.html" class="switch-btn active" aria-current="page">🔧 Бытовая техника</a>
         <a href="pc.html" class="switch-btn">💻 Компьютеры и ноутбуки</a>
       </nav>
     </div>
   </footer>
 
-  <div id="toast" class="toast">Текст скопирован — вставьте его в чат MAX</div>
+  <button type="button" class="to-top" id="toTopBtn" aria-label="Наверх">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite">Текст скопирован — вставьте его в чат MAX</div>
 
   <script>
     const MAX_URL = "https://max.ru/u/f9LHodD0cOLV-u43aC1c77Zv0kNnSQiimHVHNhE6wuB4j6na7NrMC-LQho8";
@@ -1031,11 +601,12 @@
       ]
     };
 
-    function updateSymptoms() {
-      const type = document.getElementById("applianceType").value;
-      const symptomSelect = document.getElementById("symptomSelect");
-      const list = symptomsData[type] || [];
+    const $ = (id) => document.getElementById(id);
 
+    function updateSymptoms() {
+      const type = $("applianceType").value;
+      const symptomSelect = $("symptomSelect");
+      const list = symptomsData[type] || [];
       symptomSelect.innerHTML = "";
       list.forEach(item => {
         const opt = document.createElement("option");
@@ -1043,83 +614,91 @@
         opt.textContent = item;
         symptomSelect.appendChild(opt);
       });
-
       updatePreview();
     }
 
     function buildRequestText() {
-      const format = document.getElementById("formatType").value;
-      const type = document.getElementById("applianceType").value;
-      const symptom = document.getElementById("symptomSelect").value;
-      const brand = document.getElementById("brandModel").value.trim();
-
+      const format = $("formatType").value;
+      const type = $("applianceType").value;
+      const symptom = $("symptomSelect").value;
+      const brand = $("brandModel").value.trim();
       let text = "Здравствуйте, Роман! Нужна помощь по ремонту.\n• Формат: " + format + "\n• Техника: " + type + "\n• Проблема: " + symptom;
-      if (brand) {
-        text += "\n• Модель / город: " + brand;
-      }
+      if (brand) text += "\n• Модель / город: " + brand;
       return text;
     }
 
     function updatePreview() {
       const text = buildRequestText();
-      document.getElementById("messagePreview").textContent = text;
-      document.getElementById("waConstructorLink").href = WA_BASE + encodeURIComponent(text);
+      $("messagePreview").textContent = text;
+      $("waConstructorLink").href = WA_BASE + encodeURIComponent(text);
     }
 
     function copyTextToClipboard(text) {
       if (navigator.clipboard && window.isSecureContext) {
         return navigator.clipboard.writeText(text);
-      } else {
-        const textArea = document.createElement("textarea");
-        textArea.value = text;
-        textArea.style.position = "fixed";
-        textArea.style.left = "-9999px";
-        document.body.appendChild(textArea);
-        textArea.focus();
-        textArea.select();
-        try {
-          document.execCommand("copy");
-        } catch (err) {}
-        document.body.removeChild(textArea);
-        return Promise.resolve();
       }
+      const textArea = document.createElement("textarea");
+      textArea.value = text;
+      textArea.style.position = "fixed";
+      textArea.style.left = "-9999px";
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try { document.execCommand("copy"); } catch (err) {}
+      document.body.removeChild(textArea);
+      return Promise.resolve();
     }
 
+    let toastTimer;
     function showToast(msg) {
-      const toast = document.getElementById("toast");
+      const toast = $("toast");
       toast.textContent = msg;
       toast.classList.add("show");
-      setTimeout(() => {
-        toast.classList.remove("show");
-      }, 3500);
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 3500);
+    }
+
+    function openMaxWithText(text) {
+      copyTextToClipboard(text).then(() => {
+        showToast("Текст скопирован. Открываю чат MAX — вставьте сообщение.");
+        window.open(MAX_URL, "_blank", "noopener");
+      });
     }
 
     function submitToMax() {
-      const text = buildRequestText();
-      copyTextToClipboard(text).finally(() => {
-        showToast("Текст скопирован — вставьте его в чат MAX");
-        setTimeout(() => {
-          window.open(MAX_URL, "_blank", "noopener");
-        }, 400);
-      });
-    }
-
-    function sendQuickMax(text) {
-      copyTextToClipboard(text).finally(() => {
-        showToast("Текст скопирован — вставьте его в чат MAX");
-        setTimeout(() => {
-          window.open(MAX_URL, "_blank", "noopener");
-        }, 400);
-      });
+      openMaxWithText(buildRequestText());
     }
 
     function copyDonatePhone() {
-      copyTextToClipboard(DONATE_PHONE).finally(() => {
+      copyTextToClipboard(DONATE_PHONE).then(() => {
         showToast("Номер +79823044420 скопирован для перевода по СБП");
       });
     }
 
-    document.addEventListener("DOMContentLoaded", updateSymptoms);
+    function init() {
+      $("year").textContent = new Date().getFullYear();
+      updateSymptoms();
+
+      $("applianceType").addEventListener("change", updateSymptoms);
+      ["formatType", "symptomSelect", "brandModel"].forEach(id => {
+        $(id).addEventListener("input", updatePreview);
+        $(id).addEventListener("change", updatePreview);
+      });
+      $("submitMaxBtn").addEventListener("click", submitToMax);
+      $("copyDonateBtn").addEventListener("click", copyDonatePhone);
+
+      document.querySelectorAll("[data-max-text]").forEach(btn => {
+        btn.addEventListener("click", () => openMaxWithText(btn.dataset.maxText));
+      });
+
+      const toTop = $("toTopBtn");
+      window.addEventListener("scroll", () => {
+        toTop.classList.toggle("show", window.scrollY > 600);
+      }, { passive: true });
+      toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    }
+
+    document.addEventListener("DOMContentLoaded", init);
   </script>
 </body>
 </html>
